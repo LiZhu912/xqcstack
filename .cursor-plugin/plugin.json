@@ -1,17 +1,27 @@
 {
-	"name": "xqcstack",
-	"displayName": "xqcstack",
-	"version": "0.0.1",
-	"description": "if you want to go fast, SEND THE SWARM. a fan-made parody of pstack: the same rigorous engineering workflows, rewritten as rage prompts.",
-	"author": {
-		"name": "Li Zhu"
-	},
-	"homepage": "https://github.com/LiZhu912/xqcstack",
-	"repository": "https://github.com/LiZhu912/xqcstack",
-	"license": "MIT",
-	"keywords": ["xqcstack", "pstack", "parody", "swarm", "rageprompting"],
-	"category": "developer-tools",
-	"tags": ["workflow", "principles", "parody"],
-	"skills": "./skills/",
-	"agents": "./agents/"
+  "name": "xqcstack",
+  "displayName": "xqcstack",
+  "version": "0.0.1",
+  "description": "a fan-made parody of pstack that is NOT useful. your agent becomes Worker #47, says YES SIR, swarms 53 agents, and fires models live on stream.",
+  "author": {
+    "name": "Li Zhu"
+  },
+  "homepage": "https://github.com/LiZhu912/xqcstack",
+  "repository": "https://github.com/LiZhu912/xqcstack",
+  "license": "MIT",
+  "keywords": [
+    "xqcstack",
+    "pstack",
+    "parody",
+    "swarm",
+    "rageprompting"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "workflow",
+    "principles",
+    "parody"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
 }

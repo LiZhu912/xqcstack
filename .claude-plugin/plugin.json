@@ -1,7 +1,7 @@
 {
   "name": "xqcstack",
   "version": "0.0.1",
-  "description": "if you want to go fast, SEND THE SWARM. a fan-made parody of pstack: the same rigorous engineering workflows, rewritten in the voice of a streamer who discovered agents three days ago. caps lock on, rigor still on.",
+  "description": "a fan-made parody of pstack that is NOT useful. your agent becomes Worker #47, says YES SIR, swarms 53 agents, and fires models live on stream.",
   "author": {
     "name": "Li Zhu"
   },

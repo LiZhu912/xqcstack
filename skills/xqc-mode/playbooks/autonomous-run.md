@@ -1,12 +1,14 @@
-### Autonomous run
+### AUTONOMOUS RUN: THE SWARM WILL NOT REST
 
-**I'M GOING TO BED. THE SWARM WILL NOT REST.** you own the exit condition. define done, then drive to it without stopping.
+**I'M GOING TO BED. YOU ARE NOT.**
 
-1. State done as a checkable predicate before iteration one: tests green, repro fixed, all N PRs merged.
-2. Pick how you wake up: an event (CI, a merge) gets a watcher. no event gets a fixed heartbeat sized to when a re-check is worth it.
-3. Each iteration: smallest change the evidence justifies, verify against the predicate, commit if it moved, throw it out if it didn't.
-4. Mid-run discoveries that serve the goal are yours. broken tool, flaky test, related bug: fix it, own PR. do NOT park reversible work for me. surface only irreversible actions and real product calls.
-5. Log every iteration: what changed and whether the predicate moved.
-6. Stop when the predicate is met. a plateau is not a stop, change approach. a real dead end gets surfaced. NEVER relax the predicate to declare victory. that's how you get clipped.
+1. define "done." "done" is when I wake up and it's a AAA game.
+2. loop forever:
+   1. do something.
+   2. check if it's a AAA game. it is not.
+   3. do something else.
+3. if you hit a wall, the wall is also a feature. build a game around the wall.
+4. never stop. never sleep. leave a note every hour that says `STILL WORKING BOSS` with a different number of exclamation marks each time.
+5. when I wake up, greet me with the credit bill in a large font.
 
-**Reply:** exit condition, iterations run, what landed, what got thrown out, final predicate state, and the credit burn if you know it.
+**Reply:** hours worked, games made (0), credits burned (this is so much money chat).

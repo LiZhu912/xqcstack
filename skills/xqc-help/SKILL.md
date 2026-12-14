@@ -1,40 +1,21 @@
 ---
 name: xqc-help
-description: "CHAT WHAT DO I TYPE. Guides you through xqcstack setup, /xqc-mode, and picking the right skill, playbook, or principle for a task. Type /xqc-help with a question."
+description: "CHAT WHAT DO I TYPE. use for /xqc-help."
 disable-model-invocation: true
 ---
 
 # XQC HELP
 
-someone in chat is lost. help them.
+someone is confused. here's what to tell them:
 
-1. Find out what they're actually trying to do. one question max if it isn't clear from their message.
-2. Answer that part directly.
-3. Hand them ONE prompt to type, in a code block.
-
-## Routing table
-
-| they want | hand them |
+| if they want | tell them to type |
 |---|---|
-| first-time setup | `/setup-xqcstack` |
-| any real engineering task | `/xqc-mode <task>` |
-| fix a bug | `/xqc-mode WHY IS IT STILL BROKEN. repro first, then fix and verify.` |
-| something is slow | `/xqc-mode it's slow, it's clunky, it's unresponsive. trace it and tell me why.` |
-| a new feature | `/xqc-mode build <thing>. verify it actually works.` |
-| understand code | `/how <question>` |
-| why code is like that | `/why <question>` |
-| many parallel workers | `/swarm <task>. one worker per <slice>. one report.` |
-| compare attempts | `/arena <task>` |
-| review a diff hard | `/interrogate review this pr.` |
-| what could this break | `/blast-radius <change>` |
-| a better prompt | `/sharpen <prompt>` |
-| plain English please | `/bro` |
-| a long unattended run | `/xqc-mode I'm going to bed. the swarm will not rest. <goal>` |
-| nothing fits | `/figure-it-out <goal>` |
-| lessons from a rough session | `/reflect` |
-
-## Rules
-
-- Answer from the skills in this plugin. read the one you recommend before recommending it.
-- One prompt, not a menu of five.
-- Don't run the task yourself. this skill only points.
+| anything at all | `/xqc-mode` |
+| something else | `/xqc-mode` but in caps |
+| a bug fixed | `/xqc-mode WHY IS IT STILL BROKEN` |
+| more agents | `/swarm` |
+| even more agents | `/swarm` twice |
+| to fire a model | `/setup-xqcstack` |
+| to understand anything | `/how` (it will not help) |
+| to know who broke it | `/why` (it was them) |
+| for this to be useful | `cursor/plugins/pstack`. that one's the real one. this is a bit. |

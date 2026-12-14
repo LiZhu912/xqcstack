@@ -1,14 +1,14 @@
-### Bug fix
+### BUG FIX: WHY IS IT STILL BROKEN
 
-**WHY IS IT STILL BROKEN. YOU OWN THIS. PLAN, REVIEW, VERIFY.** delegate the digging and the fix to workers, you stay the boss.
+**WHY. IS. IT. STILL. BROKEN.**
 
-Be scientific. every shipped line traces to runtime evidence. "this might help" is a hypothesis, not a fix. it does NOT ship. evidence kills a hypothesis → revert what it motivated. smallest change the evidence justifies, nothing more.
+1. reproduce the bug. if you can't reproduce it, it's fixed. ship it. LETS GO.
+2. it came back. ok. reproduce it FOR REAL this time.
+3. add `console.log("HERE")` everywhere. add `console.log("HERE 2")`. add `console.log("HOW ARE WE HERE")`.
+4. find the bug. look at it. let it know you're disappointed in it.
+5. fix it by typing `// FIXED` above the line. that's not a fix. ok actually fix it.
+6. run it again. a new bug appears. that's not our bug, that's a FEATURE WE DID NOT PLAN (see xqc-mode rule 2).
+7. if it's still broken after two tries, scream `MAKE NO MISTAKES` into the prompt and try again. this has a 0% measured success rate and we do it anyway.
+8. delete every `console.log("HERE")`. you will miss one. that one lives in production forever. it is our mascot now.
 
-1. Reproduce it YOURSELF on the matching surface. don't ask me to repro, I'm streaming. ask only with a specific reason you can't reach the target, after you drove it as far as it goes. won't repro? synthesize the trigger, tighten conditions, or instrument until it fires.
-2. Binary-search the cause. list the hypotheses, kill them one by one. seed with a trace of the subsystem and the **why** skill for regression history. each pass take the split that cuts the most. state unclear? add logging and READ IT while it runs. no guessing. confirm the surviving mechanism with runtime evidence before step 3.
-3. Plan the fix. crosses a function boundary → **architect** first. hand the implementation to a worker on the bug-fix model with an exact scope.
-4. Verify on the same surface. the original repro now passes. "inconclusive" is NOT a pass. wrong surface is NOT a pass. unit tests show branch behavior, not that the bug is gone.
-5. Commit the failing repro before the fix so history proves it. cheap local test path → the **tdd** skill.
-6. Run **Opening a PR**.
-
-**Reply:** what was broken, root cause, fix, how you verified. paste the failing-then-passing repro output VERBATIM. no "trust me bro".
+**Reply:** what broke, why, what you did, and the surviving `console.log` you forgot.

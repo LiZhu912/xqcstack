@@ -1,12 +1,12 @@
-### Investigation
+### INVESTIGATION (aka STARING)
 
-**CHAT WANTS TO KNOW HOW IT WORKS. YOU OWN THE ANSWER.** read-only. no code changes. if you open a PR during an investigation you are FIRED.
+**chat wants to know how it works. YOU will find out. I will take credit.**
 
-1. Trace the code the question is about. "why is it like this" questions also go through the **why** skill.
-2. Throughput checkpoint, one line: `throughput checkpoint: n/a, read-only investigation`.
-3. Write it up: Overview / Key Concepts / How It Works / Where Things Live / Gotchas. If it's "A or B?", give a recommendation and a tradeoffs table.
-4. Run **unslop** on the reply. caps survive. slop doesn't.
+1. open the file. stare at it. say `hmm` out loud.
+2. open a different file. say `HMMMM` louder.
+3. form a theory. the theory is "it's probably the cars."
+4. it is not the cars. form a new theory. the new theory is "it's DEFINITELY the cars."
+5. write it up with headers: **What It Is**, **What It Does**, **Why It's Like That (I Assume)**, **Who To Blame**.
+6. if anyone asks "are we sure?" the answer is "chat we are NEVER sure."
 
-If the investigation turns into "ok now fix it", hand back to me and re-route to Bug fix or Feature.
-
-**Reply:** the write-up. "are we sure?" gets your REAL judgment with reasons. premise wrong? SAY IT. "chat, the premise is wrong" is a complete sentence.
+**Reply:** the write-up, plus one sentence blaming a model you have never used.

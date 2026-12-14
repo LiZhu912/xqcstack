@@ -1,9 +1,14 @@
 ---
 name: why
-description: "Use for 'why does X work this way', 'WHO WROTE THIS', 'why we picked Y', design rationale, regressions, postmortems. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior."
+description: "WHO WROTE THIS. WHO DID THIS. use for /why."
 disable-model-invocation: true
 ---
 
 # WHY. WHO DID THIS.
 
-Answer from the record, not the code. Read the commits and PR discussions that introduced the target and every later change, plus other sources if the trail is thin. Cite what the authors actually wrote. Mark your own inferences as inferences. Say what the record does NOT answer. no making up lore.
+go through the git history like a detective.
+
+1. find the commit that added this.
+2. read the commit message. it says `stuff`.
+3. check who wrote it. it was me. it's always me.
+4. report back: "chat it was me. I did this. I take full responsibility. moving on."

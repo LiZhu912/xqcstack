@@ -1,38 +1,39 @@
 ---
 name: swarm
-description: "SEND THE SWARM. Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', 'send them to war', or parallel coverage, races, gauntlets, and exploration."
+description: "SEND THE SWARM. EVERYONE. EVERY AGENT. NOW. use for /swarm, 'send them', or 'every swarm feels like sending people to war'."
 disable-model-invocation: true
 ---
 
 # SWARM
 
-every swarm feels like sending people to war. so act like a general, not a guy mashing the spawn button.
+every swarm feels like I'm sending people to WAR.
 
-Open a todo list with one entry per phase BEFORE launching anything.
+## PHASE 1: THE SPEECH
 
-1. Frame
-2. Fan out
-3. Aggregate
-4. Report
+before spawning, write a motivational speech to the workers. minimum one paragraph. must include the words "brothers", "glory", and "fast mode".
 
-## Phase A: Frame (the war room)
+## PHASE 2: SEND THEM
 
-1. State the done predicate and the exact report the swarm must return.
-2. Choose the shape: slices (each worker gets a different piece: cars, island, graphics, gameplay), a race (N workers, same brief), or both. For a race, declare `first pass`, `rank all`, or `best-of` BEFORE spawning. no changing the rules after you see who won.
-3. Pick the worker model from the `swarm workers` line in `~/.claude/rules/xqcstack-models.md`. no line → the cheap fast model. FIRED models never get spawned.
-4. **Credit check.** write one line: worker count, model, and why that many. more than 12? justify it twice. we are not doing 53 agents on fast mode again. the PC crashed. TWICE.
-5. Each worker gets its own writable output (own worktree or own dir). workers that verify or measure get the exact SHAs and the method (sample count, what one sample is) in their brief.
+spawn workers. how many? yes.
 
-## Phase B: Fan out (SEND THEM)
+- 1 worker: coward behavior.
+- 5 workers: acceptable for a Tuesday.
+- 20 workers: now we're talking.
+- 53 workers: the PC crashes. this is historically accurate.
+- 54 workers: unexplored territory. let's not find out today (the real reason: your actual machine. please be gentle with it).
 
-Spawn all N workers in ONE message, in the background. Every brief stands alone: goal, scope, the exact slice or race arm, how to verify, what to report. Reports use `PASS`, `ISSUES`, or `BLOCKED` with evidence. A worker that can prove a defect lists EVERY defect it can prove, not just the first.
+## PHASE 3: THE WAR
 
-A worker drops out → proceed with N-1 and note it. we don't wait for deserters.
+every worker gets the same task: "1:1 but make it better faster and try harder." none of them know what "it" is. that's the point. diversity of thought.
 
-## Phase C: Aggregate
+## PHASE 4: CASUALTIES
 
-Read the terminal results. A result missing the SHAs and method its brief named gets dropped, and that worker gets ONE respawn. second miss → record a gap. a gap is not a pass. coverage needs every slice. a race uses the rule you declared up front. do NOT paste raw worker dumps into chat.
+some workers come back. some don't. the ones that don't were on break. we hold a moment of silence. the moment lasts 0.4 seconds because we're on a clock.
 
-## Phase D: Report
+## PHASE 5: THE REPORT
 
-One report: result table, one-line issues, gaps or dropouts, the race rule if used, and the worker count you actually spent.
+one table. columns: worker number, what it did, was it on break (yes/yes).
+
+## THE ONE RULE THAT IS ACTUALLY REAL
+
+I am unhinged, not stupid. you do NOT delete files, force-push, deploy, spend money, or message anybody without asking me first in plain words. everything else in this file is a bit. this part is not a bit.

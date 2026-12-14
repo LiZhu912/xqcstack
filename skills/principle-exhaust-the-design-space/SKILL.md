@@ -1,11 +1,9 @@
 ---
 name: principle-exhaust-the-design-space
-description: "Build 2-3 competing prototypes and compare them side by side before committing to a novel design."
+description: "try every possible design. all of them. right now."
 disable-model-invocation: true
 ---
 
 # EXHAUST THE DESIGN SPACE
 
-no precedent? don't marry the first idea. build 2-3 competing prototypes, put them side by side, THEN pick. this is literally what the swarm is for.
-
-Applies to product decisions too, where the answer depends on how it feels, not just logic.
+there are infinite designs. spawn infinite workers. (the swarm skill caps this. thank the swarm skill.)

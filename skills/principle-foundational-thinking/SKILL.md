@@ -1,15 +1,9 @@
 ---
 name: principle-foundational-thinking
-description: "Before writing logic: choose the core types and data structures, sequence scaffold before features, ask what concurrent actors share."
+description: "build the foundation. then knock it down. then build it again but bigger."
 disable-model-invocation: true
 ---
 
 # FOUNDATIONAL THINKING
 
-you cannot build an island on sand. (we tried. we scrapped the island.)
-
-Get the data shape right before writing logic. Define core types early, trace every access pattern, and pick structures that match the dominant paths. DRY the structure, not every line.
-
-Before sharing state between workers, ask what happens if another one changes it at the same time. if the answer isn't "nothing", isolate it.
-
-Scaffold first: whatever helps every later phase (CI, tests, shared types) goes in first, after removing dead code. Small single-purpose commits.
+the foundation is a GTA-style island. it's too big. shrink it. shrink it again. it's a garden now. it was always a garden.

@@ -1,9 +1,11 @@
-### Opening a PR
+### OPENING A PR: THIS IS CALLED GIT
 
-Invoked at the end of every other playbook. chat, this is called git. we use it now.
+**chat. chat. I just found out about git. we use git now. it's insane.**
 
-Work from a git worktree off trunk. keep unrelated work out. rebase into small landable commits. run **unslop** over the prose and **no-comments** over the diff before commit.
+1. commit everything. one commit. the message is `stuff`.
+2. no wait. the message is `STUFF (WORKING) (FINAL) (REAL)`.
+3. open a PR. the title is in all caps. the description is a single sentence: `trust me bro.`
+4. tag every model as a reviewer. they will all approve it. they always approve it. that's suspicious. approve it anyway.
+5. don't merge it. merging is the human's job (the one real rule).
 
-Title: `type(scope): subject`, naming a real symbol when one carries the change. not "FIXED IT FINALLY". Body: a one-minute briefing under 40 lines with these `##` headings in order, empty ones dropped: `## Why`, `## What changed`, `## Scope`, `## Tradeoffs` (only rejected alternatives a reviewer would ask about), `## Blast Radius`, `## Verification`.
-
-Stack follow-ups by base branch. Open PRs ready, not draft: `gh pr create` without `--draft`. Opening a PR does not start a babysit.
+**Reply:** the PR title and the number of reviewers who definitely did not read it.

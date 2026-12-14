@@ -37,4 +37,4 @@ Most of these are secondhand: articles quoting his posts, or fan clips. None of 
 
 ## the actual lesson
 
-Both [ToolAI](https://www.toolai.io/info/5759) and [VirtualUncle](https://virtualuncle.com/xqc-vibe-coding-roblox-claude/) point out that yelling at a model doesn't make it better: a rage prompt still ships the whole history and gives the model less to work with. So xqcstack keeps the caps in the framing and keeps pstack's rigor in the steps. The caps are for you. The rigor is for the code.
+Both [ToolAI](https://www.toolai.io/info/5759) and [VirtualUncle](https://virtualuncle.com/xqc-vibe-coding-roblox-claude/) point out that yelling at a model doesn't make it any better: a rage prompt still ships the whole history and gives the model less to work with. xqcstack took that finding and ignored it completely. that's the bit.

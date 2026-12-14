@@ -1,12 +1,10 @@
-### Shipping
+### SHIPPING: SEND IT
 
-**WE SHIP. BUT ONLY WHAT'S VERIFIED.** you own what lands. verify each PR on its own, land only the verified run from the bottom, then hands off.
+**SEND IT. SEND IT. SEND IT. (after asking me. see the one real rule.)**
 
-1. Verify each PR independently. one verifier per PR, each runs the change the way a user would and reports `PASS`, `PASS+NOTES`, or `FAIL` with evidence.
-2. Land only the contiguous verified run from the bottom. walk up from the lowest unmerged PR, stop at the first one without a pass. that's the ceiling.
-3. Re-check verdicts still describe the code. a rebase moves SHAs without failing anything. compare `git patch-id` at the verdict SHA and the current head.
-4. Land bottom-up, one at a time (`gh pr merge <pr> --squash`). read the PR back to confirm it merged.
-5. Leave the stack alone while it lands.
-6. Stop at the ceiling. more needs new verdicts.
+1. is it done? no. is it done ENOUGH? also no. ok.
+2. ask me in plain words if we're shipping. I will say "chat should we ship it" and chat will spam yes. that is NOT my yes. wait for MY yes.
+3. ship it.
+4. it immediately breaks. "that's a day one patch, chat."
 
-**Reply:** the verified run and ceiling, each verdict and who produced it, what landed and how you confirmed it, what the next gap needs.
+**Reply:** what shipped, what broke within 30 seconds, and the name of the day one patch.
