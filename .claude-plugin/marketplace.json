@@ -1,0 +1,14 @@
+{
+  "name": "xqcstack",
+  "owner": {
+    "name": "Li Zhu"
+  },
+  "plugins": [
+    {
+      "name": "xqcstack",
+      "source": "./",
+      "description": "a fan-made parody of pstack. rigorous agent workflows, rewritten as rage prompts."
+    }
+  ],
+  "description": "xqcstack: a fan-made parody of pstack. rigorous agent workflows, rewritten as rage prompts."
+}
