@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xqcstack",
   "version": "2.0.0",
-  "description": "a fan-made parody of pstack, version 2.0. the skills read like xQc dictated them: swarm it, get everybody back to work, forget all about that I overcooked it. not affiliated with xQc.",
+  "description": "okay chat, these are the skills for vibe coding with a bunch of guys. swarm it, get everybody back to work, forget all about that I overcooked it. fan-made, not affiliated with xQc.",
   "author": {
     "name": "Li Zhu"
   },
@@ -11,9 +11,11 @@
   "license": "MIT",
   "keywords": [
     "xqcstack",
-    "pstack",
-    "parody",
+    "xqc",
+    "vibe-coding",
     "swarm",
-    "rageprompting"
+    "rageprompting",
+    "agents",
+    "subagents"
   ]
 }

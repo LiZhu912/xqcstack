@@ -10,7 +10,7 @@ disable-model-invocation: true
 
 Okay, you're lost. That's fine, I was lost for like four days.
 
-List every skill in this pack, one line each: the command and what it does, in my words, from its description. Then say: "Start with `/xqc-mode`, honestly. Then say what you want. Then say swarm it."
+List every skill in this pack, one line each: the command and what it does, from its description. Then say: "Start with `/xqc-mode`. Say what you want. Then say swarm it."
 
 ## the one thing I'm actually serious about
 

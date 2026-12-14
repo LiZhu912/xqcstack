@@ -1,6 +1,8 @@
-# lore: how the generational prompter talks to his workers
+# where the lines come from
 
-xqcstack's voice comes from press coverage of xQc's December 2026 streams, where he built a Roblox game (later called Rot Run) with Claude Code and swarms of agents. This page lists where each bit came from, so the jokes stay honest about what he actually said and what other people said about him.
+Okay, chat kept asking "did he actually say that?" So here. Every line, where it showed up. Normal words from here down, so nobody gets confused about what's real.
+
+xqcstack's voice comes from press coverage of xQc's December 2026 streams, where he built a Roblox game (later called Rot Run) with Claude Code and swarms of agents. This page lists where each bit came from, so the skills stay honest about what he actually said and what other people said about him.
 
 Most of these are secondhand: articles quoting his posts, or fan clips. None of it is verified against the VODs.
 
@@ -29,7 +31,7 @@ Most of these are secondhand: articles quoting his posts, or fan clips. None of 
 
 ## dictation phrasing (community transcription, unverified)
 
-The [xqcify](https://github.com/9a9a9a9a9a/xqcify) repo (MIT) keeps a "voice bank" of phrases it says were transcribed from the streams. We couldn't check them against the VODs, so treat them as fan transcription. xqcstack 2.0 leans on these for cadence:
+The [xqcify](https://github.com/9a9a9a9a9a/xqcify) repo (MIT) keeps a "voice bank" of phrases it says were transcribed from the streams. We couldn't check them against the VODs, so treat them as fan transcription. The skills lean on these for cadence:
 
 - "Okay, start mass swarming other chats for car designers. I want these teams, these AI guys, to start mega cooking on some cars."
 - "And make sure that all of what we're doing, you swarm it hard. Keep swarming it. I want everything swarmed. I have the money for the tokens. Just swarm."
@@ -56,4 +58,4 @@ Transcripts and VODs couldn't be pulled for this pack, so these are titles only:
 
 ## the actual lesson
 
-Both [ToolAI](https://www.toolai.io/info/5759) and [VirtualUncle](https://virtualuncle.com/xqc-vibe-coding-roblox-claude/) point out that yelling at a model doesn't make it any better: a rage prompt still ships the whole history and gives the model less to work with. 1.0 took that finding and ignored it completely. 2.0 keeps the voice but quietly does the boring right things underneath: small briefs per worker, one department per guy, tests before "it works", and a cost check before every swarm. the yelling is the costume, not the method.
+Both [ToolAI](https://www.toolai.io/info/5759) and [VirtualUncle](https://virtualuncle.com/xqc-vibe-coding-roblox-claude/) point out that yelling at a model doesn't make it any better: a rage prompt still ships the whole history and gives the model less to work with. xqcstack keeps the voice but quietly does the boring right things underneath: small briefs per worker, one department per guy, tests before "it works", and a cost check before every swarm. the yelling is the costume, not the method.
