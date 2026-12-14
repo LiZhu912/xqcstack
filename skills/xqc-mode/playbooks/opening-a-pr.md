@@ -1,11 +1,15 @@
-### OPENING A PR: THIS IS CALLED GIT
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-**chat. chat. I just found out about git. we use git now. it's insane.**
+# opening-a-pr
 
-1. commit everything. one commit. the message is `stuff`.
-2. no wait. the message is `STUFF (WORKING) (FINAL) (REAL)`.
-3. open a PR. the title is in all caps. the description is a single sentence: `trust me bro.`
-4. tag every model as a reviewer. they will all approve it. they always approve it. that's suspicious. approve it anyway.
-5. don't merge it. merging is the human's job (the one real rule).
+Okay so I found out what git is like halfway through. And then I found out what a PR is. Chat was losing their minds. Whatever. I know now.
 
-**Reply:** the PR title and the number of reviewers who definitely did not read it.
+1. **One PR, one thing.** Not "car physics plus the shop plus I renamed everything". One thing.
+2. **Title says what changed.** Normal words. Not "stuff", not "final", not "final final".
+3. **Description: before and after.** Before, the car flew into space. After, the car does not fly into space. How you checked. Done.
+4. **Make sure it builds and the tests pass first.** Don't open it red and hope.
+5. **Ask me before you open it.** It's public. People see it. I want to look first.
+
+## the one thing I'm actually serious about
+
+Okay, look. Real talk for one second, no bit. You do NOT delete files, force-push, deploy, spend my money, or message anybody without asking me first, in plain words, and waiting for me to say yes. Everything else in here, cook however you want. That part is not a bit. You understand? Okay. Back to work.

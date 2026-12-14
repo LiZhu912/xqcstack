@@ -1,9 +1,11 @@
 ---
 name: principle-encode-lessons-in-structure
-description: "I told you twice. now it's tattooed on the codebase."
+description: "If we learned it the hard way, put it somewhere the next guy can't miss it. A principle from xqcstack."
 disable-model-invocation: true
 ---
 
-# ENCODE LESSONS IN STRUCTURE
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-every lesson becomes a comment in all caps at the top of `main.lua`. the chat-mod will delete it. we write it again. this is the cycle.
+# encode lessons in structure
+
+Every new agent starts with zero memory. Zero. So if a guy learns "don't spawn 900 cars in one loop", and it's only in his chat, the next guy spawns 900 cars. Put it in a test, a check, a note file they all read. Somewhere it sticks.

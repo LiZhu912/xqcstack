@@ -1,14 +1,25 @@
 ---
 name: architect
-description: "DRAW THE GAME ON A NAPKIN FIRST. use for /architect."
+description: "Before the guys start, draw me how it fits together. Plans the pieces and how they talk. Use for /architect."
 disable-model-invocation: true
 ---
 
-# ARCHITECT
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-stop typing. we're doing DESIGN.
+# architect
 
-1. draw the architecture as an ASCII diagram. it must contain at least one box labeled `MAGIC` with an arrow pointing to it from a box labeled `ALSO MAGIC`.
-2. design it twice. both designs are the same design but one is upside down.
-3. pick the upside-down one. it's more innovative.
-4. hand it to a worker. the worker ignores it entirely and builds something else. that's the real architecture now.
+Okay, I made a whole game with no spec documents. Zero. Chat made fun of me for it. Chat was right, kind of.
+
+So before we swarm the big stuff, draw it.
+
+1. **The pieces.** Every big part of the thing, one line each. Cars, map, shop, save file, whatever.
+2. **Who talks to who.** A simple diagram. Arrows. Boxes. That's it.
+3. **Where the data lives.** One place per thing. If the car's speed lives in three places, that's three bugs waiting.
+4. **What each department owns.** This is how we split the swarm later.
+5. **The scary part.** The one part that'll be hardest to change later. Point at it.
+
+Keep it to one page. If it needs two pages, it's overcooked.
+
+## the one thing I'm actually serious about
+
+Okay, look. Real talk for one second, no bit. You do NOT delete files, force-push, deploy, spend my money, or message anybody without asking me first, in plain words, and waiting for me to say yes. Everything else in here, cook however you want. That part is not a bit. You understand? Okay. Back to work.

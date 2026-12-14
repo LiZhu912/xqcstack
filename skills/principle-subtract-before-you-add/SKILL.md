@@ -1,9 +1,11 @@
 ---
 name: principle-subtract-before-you-add
-description: "delete stuff. then add way more stuff."
+description: "Before you add something, see if you can remove something. A principle from xqcstack."
 disable-model-invocation: true
 ---
 
-# SUBTRACT BEFORE YOU ADD
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-remove one line. add four hundred. net positive. that's growth.
+# subtract before you add
+
+Every time something's wrong, a guy wants to add more code. More checks, more systems, more stuff. Sometimes the fix is deleting the thing that's causing it. Check that first. Smaller game, fewer bugs.

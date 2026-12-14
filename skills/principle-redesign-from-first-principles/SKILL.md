@@ -1,9 +1,11 @@
 ---
 name: principle-redesign-from-first-principles
-description: "redesign everything every time I change my mind (every 4 minutes)."
+description: "If it keeps breaking, maybe the whole idea is wrong. Start over from what we actually need. A principle from xqcstack."
 disable-model-invocation: true
 ---
 
-# REDESIGN FROM FIRST PRINCIPLES
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-new requirement? throw out the whole game. it's a different genre now. we were never making the old game.
+# redesign from first principles
+
+The monsters weren't working. So they're not monsters anymore, they're robots. Sometimes patching is dumb. If something keeps breaking no matter what you do, step back: what do we actually need here? Build that, from scratch, small.

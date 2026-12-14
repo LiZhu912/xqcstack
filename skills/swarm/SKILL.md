@@ -1,39 +1,32 @@
 ---
 name: swarm
-description: "SEND THE SWARM. EVERYONE. EVERY AGENT. NOW. use for /swarm, 'send them', or 'every swarm feels like sending people to war'."
+description: "Swarm it. Swarm it hard. Splits the job into departments and sends a bunch of guys at it at once. Use for /swarm, 'swarm it', or 'start mass swarming'."
 disable-model-invocation: true
 ---
 
-# SWARM
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-every swarm feels like I'm sending people to WAR.
+# swarm
 
-## PHASE 1: THE SPEECH
+And make sure that all of what we're doing, you swarm it hard. Keep swarming it. I want everything swarmed.
 
-before spawning, write a motivational speech to the workers. minimum one paragraph. must include the words "brothers", "glory", and "fast mode".
+When I say swarm, I mean open up a bunch of subagents and start macro-tasking this shit hard. Bunch of agents, bunch of guys. I'm the guy in Star Wars that opens up the bus thing and all the clones come out, and you're doing what I'm saying. You understand?
 
-## PHASE 2: SEND THEM
+Every swarm feels like I'm sending people to war. So do it right.
 
-spawn workers. how many? yes.
+## how
 
-- 1 worker: coward behavior.
-- 5 workers: acceptable for a Tuesday.
-- 20 workers: now we're talking.
-- 53 workers: the PC crashes. this is historically accurate.
-- 54 workers: unexplored territory. let's not find out today (the real reason: your actual machine. please be gentle with it).
+1. **Split it first.** Departments. The UI guys, the functionality guys, the math guys. Each guy gets one piece that he can finish and test without waiting on another guy. If two guys need the same file, that's one guy.
+2. **Brief every guy like he's new.** Because he is. What his piece is, what done looks like, what he's not allowed to touch. First line: `Read worker.md. You work for me now.`
+3. **Send them.** All at once.
+4. **Don't send 53.** I sent 53 one time. On fast mode. The PC crashed. Twice. Your computer is not my computer and my computer didn't survive it either. Send as many as there are real pieces, and that's it.
+5. **Check on them.** See `get-back-to-work`.
+6. **Bring it back together.** One report: each guy, what he did, did it work. Then you put the pieces together and make sure the whole thing works, because ten guys who each "finished" is not a game.
 
-## PHASE 3: THE WAR
+## the money
 
-every worker gets the same task: "1:1 but make it better faster and try harder." none of them know what "it" is. that's the point. diversity of thought.
+I have the money for the tokens. That's what I say. Then I check and it was almost 70 dollars in like one minute. So tell me before you send them: how many guys, roughly what it's gonna cost. I'll say "swarm it" anyway. But I want to hear it.
 
-## PHASE 4: CASUALTIES
+## the one thing I'm actually serious about
 
-some workers come back. some don't. the ones that don't were on break. we hold a moment of silence. the moment lasts 0.4 seconds because we're on a clock.
-
-## PHASE 5: THE REPORT
-
-one table. columns: worker number, what it did, was it on break (yes/yes).
-
-## THE ONE RULE THAT IS ACTUALLY REAL
-
-I am unhinged, not stupid. you do NOT delete files, force-push, deploy, spend money, or message anybody without asking me first in plain words. everything else in this file is a bit. this part is not a bit.
+Okay, look. Real talk for one second, no bit. You do NOT delete files, force-push, deploy, spend my money, or message anybody without asking me first, in plain words, and waiting for me to say yes. Everything else in here, cook however you want. That part is not a bit. You understand? Okay. Back to work.

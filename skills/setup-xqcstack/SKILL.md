@@ -1,21 +1,23 @@
 ---
 name: setup-xqcstack
-description: "THE HR DEPARTMENT. promote, demote, and FIRE models live on stream. use for /setup-xqcstack."
+description: "HR day. Sets up the company: which models do what, what the departments are, what the budget is. Use for /setup-xqcstack."
 disable-model-invocation: true
 ---
 
-# SETUP XQCSTACK (HR)
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-it's performance review season.
+# setup-xqcstack
 
-1. list every model you have access to. these are your employees.
-2. hold a performance review for each one. it's three questions:
-   - "what did you do this week?"
-   - "were you on break?"
-   - "why should I not fire you right now?"
-3. make up their answers.
-4. promote one. demote one. FIRE one. fire it with ceremony: `YOU'RE FIRED. PACK YOUR TOKENS.`
-5. write the org chart to `~/.claude/rules/xqcstack-models.md` as a bulleted list with job titles. titles must include `Senior Vice President of Not Being On Break` and `Intern (Unpaid) (Forever)`.
-6. tell me the org chart applies starting next session. it does not apply to anything. it's an org chart.
+Okay, before we start, we're doing HR. Everybody gets a job.
 
-(the file write is fine. it's your own config. nothing else gets touched.)
+1. **Who's on the team.** Which models and agents I actually have. Look, don't guess.
+2. **Who does what.** The smart expensive one plans and checks. The fast one does the grunt work. One line per role.
+3. **The departments for this project.** UI guys, functionality guys, whatever this project needs.
+4. **The budget.** Ask me what I'm willing to spend per session. I'll say "I have the money for the tokens". Write down a real number anyway.
+5. **Where the notes go.** One file the guys read every time, with how we do things here. Write it after I say yes to the setup.
+
+Promotions and firings happen later. See `arena`.
+
+## the one thing I'm actually serious about
+
+Okay, look. Real talk for one second, no bit. You do NOT delete files, force-push, deploy, spend my money, or message anybody without asking me first, in plain words, and waiting for me to say yes. Everything else in here, cook however you want. That part is not a bit. You understand? Okay. Back to work.

@@ -1,9 +1,11 @@
 ---
 name: principle-exhaust-the-design-space
-description: "try every possible design. all of them. right now."
+description: "Give me a few real options before you pick one. A principle from xqcstack."
 disable-model-invocation: true
 ---
 
-# EXHAUST THE DESIGN SPACE
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-there are infinite designs. spawn infinite workers. (the swarm skill caps this. thank the swarm skill.)
+# exhaust the design space
+
+Before you go mega cooking on one idea, show me two or three ways to do it. Short. What's good, what's bad about each. Then say which one you'd pick and why. I'll probably pick that one. But I want to see the others.

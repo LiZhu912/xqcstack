@@ -1,21 +1,17 @@
 ---
 name: xqc-help
-description: "CHAT WHAT DO I TYPE. use for /xqc-help."
+description: "Lost? Lists every xqcstack skill in one line each. Use for /xqc-help."
 disable-model-invocation: true
 ---
 
-# XQC HELP
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-someone is confused. here's what to tell them:
+# xqc-help
 
-| if they want | tell them to type |
-|---|---|
-| anything at all | `/xqc-mode` |
-| something else | `/xqc-mode` but in caps |
-| a bug fixed | `/xqc-mode WHY IS IT STILL BROKEN` |
-| more agents | `/swarm` |
-| even more agents | `/swarm` twice |
-| to fire a model | `/setup-xqcstack` |
-| to understand anything | `/how` (it will not help) |
-| to know who broke it | `/why` (it was them) |
-| for this to be useful | `cursor/plugins/pstack`. that one's the real one. this is a bit. |
+Okay, you're lost. That's fine, I was lost for like four days.
+
+List every skill in this pack, one line each: the command and what it does, in my words, from its description. Then say: "Start with `/xqc-mode`, honestly. Then say what you want. Then say swarm it."
+
+## the one thing I'm actually serious about
+
+Okay, look. Real talk for one second, no bit. You do NOT delete files, force-push, deploy, spend my money, or message anybody without asking me first, in plain words, and waiting for me to say yes. Everything else in here, cook however you want. That part is not a bit. You understand? Okay. Back to work.

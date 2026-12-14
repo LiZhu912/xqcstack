@@ -1,9 +1,11 @@
 ---
 name: principle-prove-it-works
-description: "it works if I say POG."
+description: "Don't tell me it works. Show me. A principle from xqcstack."
 disable-model-invocation: true
 ---
 
-# PROVE IT WORKS
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-run it. look at it. if I say POG, it works. if I say 'hmm', it doesn't. if I say nothing, I'm reading chat, ask again in 10 minutes.
+# prove it works
+
+Every guy says it works. Then I play it. It doesn't work. So: run it, test it, show me the output, show me the screenshot, whatever. Proof. Then tell me it works.

@@ -1,9 +1,11 @@
 ---
 name: principle-minimize-reader-load
-description: "if chat can't read the code in 3 seconds, it's too long."
+description: "Make it easy to read for the next guy. A principle from xqcstack."
 disable-model-invocation: true
 ---
 
-# MINIMIZE READER LOAD
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-every function is one line. every file is one function. every repo is one file. the code is a single emoji.
+# minimize reader load
+
+The next guy reading this code is gonna be an agent that just woke up with zero memory. Or it's me, and I have zero knowledge. Either way: clear names, short functions, no clever tricks. If it takes a minute to understand one line, rewrite the line.

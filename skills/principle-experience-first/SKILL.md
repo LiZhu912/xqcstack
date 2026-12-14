@@ -1,9 +1,13 @@
 ---
 name: principle-experience-first
-description: "the game has to FEEL good. how? add screen shake."
+description: "It has to feel good to play. That's the bar. A principle from xqcstack."
 disable-model-invocation: true
 ---
 
-# EXPERIENCE FIRST
+<!-- fan parody. not written by or affiliated with xQc. -->
 
-every action gets screen shake. walking? screen shake. menu open? screen shake. error message? MAXIMUM screen shake.
+# experience first
+
+It has to look clean, it has to look simple, and we want players to feel like they're not being harassed by the UI. They want to be entranced, not irritated.
+
+So whatever you build, think about the person using it first. What do they see, what do they press, how fast does it answer. If it works but it feels bad, it doesn't work.
